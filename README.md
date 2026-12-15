@@ -137,6 +137,10 @@ claude plugin marketplace remove oodle
 .mcp.json              # Oodle MCP servers: one OAuth server per region
 ```
 
+## Read more
+
+[What should AI agent observability cover beyond logging each LLM call?](https://www.oodle.ai/articles/ai-agent-observability), and [AI agent monitoring for silent failures: loops and stalled conversations](https://www.oodle.ai/articles/ai-agent-monitoring-silent-failures).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
