@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oodle-ai/mcp-server",
+  "title": "Oodle",
+  "description": "Oodle's MCP server lets Claude, Cursor and Codex query logs, metrics, traces and agent traces.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.oodle.ai/integrations/mcp/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/oodle-ai/claude-code-plugin/main/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eu1.oodle.ai/mcp/v1",
+      "headers": [
+        {
+          "name": "X-API-KEY",
+          "description": "Copy your Oodle API key from the MCP Server tile on the Integrations page in Oodle.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://ap1.oodle.ai/mcp/v1",
+      "headers": [
+        {
+          "name": "X-API-KEY",
+          "description": "Copy your Oodle API key from the MCP Server tile on the Integrations page in Oodle.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://us1.oodle.ai/mcp/v1",
+      "headers": [
+        {
+          "name": "X-API-KEY",
+          "description": "Copy your Oodle API key from the MCP Server tile on the Integrations page in Oodle.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
